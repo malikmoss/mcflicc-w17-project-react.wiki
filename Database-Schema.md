@@ -29,11 +29,11 @@ McFlicc is a 'Flickr' clone, dedicated to posting pictures of non-traditional Mc
 | `id`                 | integer   | not null, primary key          |
 | `photo`              | image     | not null                       |
 | `albumId`            | integer   | not null                       |
-| `authorId`           | integer   | not null, indexed, foreign key |
+| `userId`             | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `authorId` references `Users` table
+- `userId` references `Users` table
 - index on `authorId` 
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Tags` association
@@ -72,13 +72,13 @@ McFlicc is a 'Flickr' clone, dedicated to posting pictures of non-traditional Mc
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `photoId`         | integer   | not null, indexed, foreign key |
-| `authorId`        | integer   | not null, indexed, foreign key |
+| `userId`          | integer   | not null, indexed, foreign key |
 | `body`            | string    | not null                       |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `photoId` references `Photos` table
-- `authorId` references `Users` table
+- `userId` references `Users` table
 - Sequelize `belongsTo` photoId association
 - Sequelize `belongsTo` `userId` association
 
