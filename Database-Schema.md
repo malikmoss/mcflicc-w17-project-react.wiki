@@ -1,4 +1,6 @@
-Welcome to the McFlicc-Project wiki!
+Welcome to the McFlicc-Project wiki! 
+
+McFlicc is a 'Flickr' clone, dedicated to posting pictures of non-traditional McDonald's around the world.
 
 ### Schema for PostgresQL using Sequelize
 [Schema Diagram](https://dbdiagram.io/d/6033b7ddfcdcb6230b20ef75)
